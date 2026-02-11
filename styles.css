@@ -1,0 +1,35 @@
+.elegant{
+    background-color: rgb(255, 0, 170);
+
+}
+
+#myButtonsi{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(255, 255, 255);
+}
+
+#myButtonno{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(221, 9, 9);
+}
+
+#myButton{
+    width: 200px;
+    height: 200px;
+    background-color: aqua;
+}
+
+
+#div2{
+    background-color: aqua;
+}
+
+div{
+    border: 1px solid rgb(255, 255, 255)
+}
+
+body {
+    background-color:rgb(226, 208, 43);
+}
